@@ -1,0 +1,88 @@
+*{
+    color: rgb(0, 0, 0);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+h1{color: #620860;}
+ 
+h2{color: #620869;}
+ 
+section{background-color: rgb(140, 140, 201);
+}
+ 
+.creation-date{
+    color: #121212;
+}
+ 
+.container{
+    width: 1264px;
+    margin: 0 auto 0 auto;
+}
+ 
+.creation-date{
+    color: #121212;
+}
+ 
+.articles{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+ 
+.articles article{
+    width: 30%;
+}
+ 
+.articles article img{
+    height: 160px;
+}
+ 
+section{
+    padding: 16px 8;
+}
+ 
+.articles articles a:hover{
+    text-decoration: underline;
+    background-color: #120229;
+}
+ 
+#sports{
+    background-color: rgb(255, 255, 255);
+}
+#esportesimg{
+    max-width:200px;
+    max-height:150px;
+    width: auto;
+    height: auto;
+}
+
+#basqueteimg{
+    max-width:200px;
+    max-height:150px;
+    width: auto;
+    height: auto;
+}
+
+#economiaimg{
+    max-width:200px;
+    max-height:150px;
+    width: auto;
+    height: auto;
+}
+
+#euroimg{
+    max-width:200px;
+    max-height:150px;
+    width: auto;
+    height: auto;
+}
+
+.articles article a{
+    background-color: #120229;
+    color: aliceblue;
+    padding: 8px;
+    display: inline-block;
+    text-decoration: none;
+}

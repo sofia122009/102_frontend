@@ -1,0 +1,56 @@
+*{
+    color: rgb(0, 0, 0);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1{color: #4a1e1e;}
+
+h2{color: #4b0b0b;}
+
+.creation-date{
+    color: #121212;
+}
+
+.container{
+    width: 1264px;
+    margin: 0 auto 0 auto;
+}
+
+.creation-date{
+    color: #121212;
+}
+
+.articles{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.articles article{
+    width: 30%;
+}
+
+.articles article img{
+    height: 160px;
+}
+
+#sports {
+    background-size: 100%;
+    background-color: rgb(172, 43, 43);
+}
+#economy {
+    background-size: 100%;
+    background-color: rgb(43, 172, 60);
+}
+
+#Entretainment {
+    background-size: 100%;
+    background-color: rgb(43, 54, 172);
+}
+
+#Technology {
+    background-size: 100%;
+    background-color: rgb(172, 161, 43);
+}
